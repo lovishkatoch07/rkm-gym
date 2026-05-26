@@ -1,0 +1,6 @@
+{
+  "name": "RKM Gym",
+  "description": "An affordable premium gym website in Jammu featuring modern equipment, pristine hygiene, and highly motivating trainers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
