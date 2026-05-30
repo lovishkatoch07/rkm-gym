@@ -16,8 +16,8 @@ export const FACEBOOK_HANDLE = "rkmgym.jammu";
 export const gymPhoneNumber = "+919419194200"; // Real-style contact
 export const GYM_LOCATION = {
   address: "3-A/C, Green Belt Rd, Gandhi Nagar, Jammu, Jammu and Kashmir 180004",
-  mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3356.5912386419515!2d74.8647039!3d32.7100959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!2f40!3m2!1i1024!2i768!2f40!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391e846059c28891%3A0xe4f7574ea6d12347!2shere%20RKM%20GYM!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin", // Valid Google Map placeholder embed or near real coordinates
-  gmapsLink: "https://maps.app.goo.gl/YmsN1C4qgM4MvS3K7",
+  mapEmbedUrl: "https://www.google.com/maps?q=RKM%20Gym,%20Green%20Belt%20Road,%20Gandhi%20Nagar,%20Jammu&z=17&output=embed", // Working live map embed URL for RKM Gym Jammu
+  gmapsLink: "https://www.google.com/maps/search/?api=1&query=RKM+GYM+Green+Belt+Road+Gandhi+Nagar+Jammu",
   openingHours: [
     { day: "Monday - Saturday", hours: "05:00 AM - 10:00 PM" },
     { day: "Sunday", hours: "06:00 AM - 11:00 AM" }

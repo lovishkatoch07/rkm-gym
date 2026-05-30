@@ -7,7 +7,11 @@ import { useState, useEffect } from "react";
 import { Dumbbell, Phone, Menu, X, MessageSquare } from "lucide-react";
 import { gymPhoneNumber, INSTAGRAM_HANDLE } from "../data";
 
-export default function Header() {
+interface HeaderProps {
+  currentPage: string;
+}
+
+export default function Header({ currentPage }: HeaderProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -27,6 +31,12 @@ export default function Header() {
     { name: "Gallery", href: "#gallery" },
     { name: "Location", href: "#location" },
   ];
+
+  const isActive = (href: string) => {
+    const pageName = href.replace("#", "");
+    if (currentPage === "home" && pageName === "home") return true;
+    return currentPage === pageName;
+  };
 
   return (
     <header
@@ -60,7 +70,11 @@ export default function Header() {
               <a
                 key={link.name}
                 href={link.href}
-                className="font-sans text-sm font-medium text-gray-400 hover:text-emerald-400 transition-colors duration-300 relative py-2 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-emerald-400 after:scale-x-0 hover:after:scale-x-100 after:origin-right hover:after:origin-left after:transition-transform after:duration-300"
+                className={`font-sans text-sm font-medium transition-colors duration-300 relative py-2 ${
+                  isActive(link.href)
+                    ? "text-emerald-400 after:scale-x-100"
+                    : "text-gray-400 hover:text-emerald-400 after:scale-x-0"
+                } after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-emerald-400 hover:after:scale-x-100 after:origin-right hover:after:origin-left after:transition-transform after:duration-300`}
               >
                 {link.name}
               </a>
@@ -112,7 +126,11 @@ export default function Header() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="font-display font-medium text-lg text-gray-300 hover:text-emerald-400 py-2 border-b border-white/5 last:border-0 transition-colors"
+                className={`font-display font-medium text-lg py-2 border-b border-white/5 last:border-0 transition-colors ${
+                  isActive(link.href)
+                    ? "text-emerald-400 font-bold"
+                    : "text-gray-300 hover:text-emerald-400"
+                }`}
               >
                 {link.name}
               </a>

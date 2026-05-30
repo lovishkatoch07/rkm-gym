@@ -167,7 +167,7 @@ export default function ContactLocation() {
             <iframe
               title="RKM Gym Location Map"
               src={GYM_LOCATION.mapEmbedUrl}
-              className="w-full h-full min-h-[320px] grayscale brightness-75 contrast-120 border-0"
+              className="w-full h-full min-h-[380px] border-0"
               allowFullScreen={true}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
