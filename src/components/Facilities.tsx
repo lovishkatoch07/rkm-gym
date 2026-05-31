@@ -32,7 +32,7 @@ export default function Facilities() {
           </h2>
           <div className="h-1.5 w-24 bg-emerald-500 mx-auto mt-4 rounded-full" />
           <p className="font-sans text-gray-400 mt-4 leading-relaxed font-light">
-            We supply high-caliber gym facilities in Jammu that rivals expensive club memberships, ensuring you train comfortably and hygenic.
+            We supply high-caliber gym facilities in Jammu that rival expensive club memberships, ensuring you train comfortably and hygienically.
           </p>
         </div>
 

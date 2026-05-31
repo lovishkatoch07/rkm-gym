@@ -15,7 +15,7 @@ interface DirectoryCardProps {
 
 const directoryItems = [
   {
-    title: "Why Lovish RKM Gym?",
+    title: "Why RKM Gym?",
     description: "Discover our unique focus on elite biomechanical equipment, high hygiene loops, and dedicated trainers.",
     features: ["spotless sanitation", "no congestion", "expert support"],
     icon: HelpCircle,

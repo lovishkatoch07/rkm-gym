@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, ChangeEvent, FormEvent } from "react";
+import React, { useState, useEffect, ChangeEvent, FormEvent } from "react";
 import { X, Send, CheckCircle2, MessageSquare, PhoneCall } from "lucide-react";
 import { gymPhoneNumber } from "../data";
 
@@ -26,12 +26,14 @@ export default function MembershipModal({
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  if (!isOpen) return null;
+  // React to plan selection changes when modal opens or selectedPlanName changes
+  useEffect(() => {
+    if (isOpen) {
+      setFormData((prev) => ({ ...prev, chosenPlan: selectedPlanName }));
+    }
+  }, [isOpen, selectedPlanName]);
 
-  // React to plan selection changes at initialization
-  if (selectedPlanName && formData.chosenPlan !== selectedPlanName && !isSubmitted) {
-    setFormData((prev) => ({ ...prev, chosenPlan: selectedPlanName }));
-  }
+  if (!isOpen) return null;
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
     const { name, value } = e.target;

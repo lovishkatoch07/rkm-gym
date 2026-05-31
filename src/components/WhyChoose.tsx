@@ -29,7 +29,7 @@ export default function WhyChoose() {
     {
       id: "hygiene",
       title: "Hygienic Environment",
-      description: "Prstine, dust-free gym floor and actively sanitised workout equipment. Gym benches are wiped after sessions for absolute mental relaxation.",
+      description: "Pristine, dust-free gym floor and actively sanitised workout equipment. Gym benches are wiped after sessions for absolute mental relaxation.",
       iconName: "Sparkles",
       badge: "100% Safe"
     },

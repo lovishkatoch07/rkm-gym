@@ -134,6 +134,8 @@ export default function App() {
           >
             <Hero onJoinClick={() => handleOpenJoinModal("Cardio Plan")} />
             <HomeDirectory />
+            <Membership onSelectPlan={(plan) => handleOpenJoinModal(plan)} />
+            <GallerySection />
             <ContactLocation />
             <FinalCTA onJoinClick={() => handleOpenJoinModal("Cardio Plan")} />
           </motion.div>
